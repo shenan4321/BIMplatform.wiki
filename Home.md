@@ -3,4 +3,5 @@
 * MongoDB  
 * Maven  
 * Angularjs  
+* Jquery  
 * Threejs  
