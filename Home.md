@@ -1,4 +1,4 @@
-软件采用以下技术：  
+BIMplatform采用以下框架及技术：  
 * Spring   
 * MongoDB  
 * Maven  
